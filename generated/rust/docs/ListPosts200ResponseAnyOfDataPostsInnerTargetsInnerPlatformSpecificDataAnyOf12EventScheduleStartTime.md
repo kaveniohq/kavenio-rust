@@ -1,0 +1,14 @@
+# ListPosts200ResponseAnyOfDataPostsInnerTargetsInnerPlatformSpecificDataAnyOf12EventScheduleStartTime
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**hours** | Option<**i32**> |  | [optional]
+**minutes** | Option<**i32**> |  | [optional]
+**seconds** | Option<**i32**> |  | [optional]
+**nanos** | Option<**i32**> |  | [optional]
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+

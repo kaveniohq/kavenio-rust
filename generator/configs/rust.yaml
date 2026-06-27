@@ -1,0 +1,10 @@
+generatorName: rust
+inputSpec: openapi/openapi.json
+outputDir: generated/rust
+packageName: kavenio
+additionalProperties:
+  packageName: kavenio
+  packageDescription: Kavenio API SDK for Rust
+  packageRepository: https://github.com/kaveniohq/kavenio-rust
+  supportAsync: true
+  disallowAdditionalPropertiesIfNotPresent: false
